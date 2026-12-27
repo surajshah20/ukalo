@@ -21,16 +21,15 @@ This is a static site (no backend, database, or environment variables required).
 
 1. Push this repository to GitHub: `https://github.com/surajshah20/ukalo.git`
 2. In Vercel, import `surajshah20/ukalo`.
-3. Keep the default project settings — `vercel.json` at the repo root configures everything:
-   - **Install command:** `npm --prefix site install`
-   - **Build command:** `npm --prefix site run build`
-   - **Output directory:** `site/dist`
+3. Configure the project settings:
+   - **Root Directory:** `site`
+   - **Framework Preset:** `Vite`
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist`
 
-Or deploy from the CLI at the repo root:
+Or deploy from the CLI inside `site/`:
 
-    vercel --prod
-
-If you prefer setting **Root Directory** to `site` in Vercel instead of using the root `vercel.json`, use `npm run build` and output directory `dist`.
+    cd site && vercel --prod
 
 ## Accuracy
 
