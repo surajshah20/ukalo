@@ -1,0 +1,299 @@
+{
+ "lead-ebc": {
+  "cap": "Everest and Nuptse above the Khumbu Glacier",
+  "h": null,
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Everest,_Nuptse,_Khumbu_Glacier,_Nepal,_Himalayas.jpg",
+  "title": "Everest, Nuptse, Khumbu Glacier, Nepal, Himalayas"
+ },
+ "lead-abc": {
+  "cap": "Annapurna South from the base camp trail",
+  "h": null,
+  "by": "Arto Marttinen wandervisions",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Annapurna_Base_Camp,_Ghandruk,_Nepal_(Unsplash).jpg",
+  "title": "Annapurna Base Camp, Ghandruk, Nepal (Unsplash)"
+ },
+ "lead-langtang": {
+  "cap": "Kyanjin Gompa in the Langtang valley",
+  "h": 3870,
+  "by": "Santosh Yonjan",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kenzin_valley_Rasuwa.jpg",
+  "title": "Kenzin valley Rasuwa"
+ },
+ "lead-poonhill": {
+  "cap": "Dhaulagiri at sunrise from Poon Hill",
+  "h": 3210,
+  "by": "Gerd Eichmann",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Poon_Hill-68-Besucher_vor_Dhaulagiri-2013-gje.jpg",
+  "title": "Poon Hill-68-Besucher vor Dhaulagiri-2013-gje"
+ },
+ "ebc-0": {
+  "cap": "Bridge over the Dudh Koshi, Phakding",
+  "h": 2610,
+  "by": "Gerd Eichmann",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Phakding-42-Dudh_Koshi-Bruecke-2007-gje.jpg",
+  "title": "Phakding-42-Dudh Koshi-Bruecke-2007-gje"
+ },
+ "ebc-1": {
+  "cap": "Namche Bazaar",
+  "h": 3440,
+  "by": "Chris Brown",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Namche_(26663229686).jpg",
+  "title": "Namche (26663229686)"
+ },
+ "ebc-2": {
+  "cap": "Shopping street, Namche Bazaar",
+  "h": 3440,
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar,_Shopping_street,_Nepal.jpg",
+  "title": "Namche Bazaar, Shopping street, Nepal"
+ },
+ "ebc-3": {
+  "cap": "Ama Dablam through the Tengboche monastery gate",
+  "h": 3860,
+  "by": "Faj2323",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Tengboche_Monastery.jpg",
+  "title": "Entrance to Tengboche Monastery"
+ },
+ "ebc-4": {
+  "cap": "Dingboche, with Lhotse behind",
+  "h": 4410,
+  "by": "Superikonoskop",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dingboche_Lhotse.jpg",
+  "title": "Dingboche Lhotse"
+ },
+ "ebc-5": {
+  "cap": "Dingboche from the ridge",
+  "h": null,
+  "by": "Nirojsedhai",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dingboche_settlement.jpg",
+  "title": "Dingboche settlement"
+ },
+ "ebc-6": {
+  "cap": "Pheriche from the trail to Dughla",
+  "h": null,
+  "by": "Niklassletteland",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pheriche_as_Seen_from_the_Trail_from_Dingboche_to_Thokla.jpg",
+  "title": "Pheriche as Seen from the Trail from Dingboche to Thokla"
+ },
+ "ebc-7": {
+  "cap": "Lobuche in snow",
+  "h": 4940,
+  "by": "Gerd Eichmann",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lobuche-86-im_Schnee-2007-gje.jpg",
+  "title": "Lobuche-86-im Schnee-2007-gje"
+ },
+ "ebc-8": {
+  "cap": "Base camp tents, seen from Kala Patthar",
+  "h": 5364,
+  "by": "Goutam1962",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_from_Kala_Patther.jpg",
+  "title": "Everest Base Camp from Kala Patther"
+ },
+ "ebc-9": {
+  "cap": "Everest from the top of Kala Patthar",
+  "h": 5550,
+  "by": "Gerd Eichmann",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kala_Patthar-64-Gipfel-Everest-Lhotse-2007-gje.jpg",
+  "title": "Kala Patthar-64-Gipfel-Everest-Lhotse-2007-gje"
+ },
+ "ebc-10": {
+  "cap": "High bridge below Namche",
+  "h": null,
+  "by": "John Pavelka",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bridge_Traffic_(7476663788).jpg",
+  "title": "Bridge Traffic (7476663788)"
+ },
+ "ebc-11": {
+  "cap": "Lukla, early morning",
+  "h": 2840,
+  "by": "Moralist",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lukla_village.JPG",
+  "title": "Lukla village"
+ },
+ "abc-0": {
+  "cap": "Ghandruk",
+  "h": 2010,
+  "by": "Gerd Eichmann",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ghandruk-238-Ortsbild-2013-gje.jpg",
+  "title": "Ghandruk-238-Ortsbild-2013-gje"
+ },
+ "abc-1": {
+  "cap": "Chorten on the trail, Chhomrong",
+  "h": 2170,
+  "by": "Bijay Chaurasia",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chorten_in_middle_of_trekking_trial,_Chomrong-Kaski_District-2987.jpg",
+  "title": "Chorten in middle of trekking trial, Chomrong-Kaski District-2987"
+ },
+ "abc-2": {
+  "cap": "Lodge between Chhomrong and Deurali",
+  "h": null,
+  "by": "Josep M. Gracia",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ABC_-_Mountain_lodge_between_Chhomrong_and_Deurali,_Nepal,_2016.jpg",
+  "title": "ABC - Mountain lodge between Chhomrong and Deurali, Nepal, 2016"
+ },
+ "abc-3": {
+  "cap": "Deurali in the mist",
+  "h": 3230,
+  "by": "Josep M. Gracia",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ABC_-_Deurali_on_the_Annapurna_Base_Camp_trek,_Nepal,_2016.jpg",
+  "title": "ABC - Deurali on the Annapurna Base Camp trek, Nepal, 2016"
+ },
+ "abc-4": {
+  "cap": "The gorge towards Machhapuchhre Base Camp",
+  "h": null,
+  "by": "Josep M. Gracia",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ABC_-_Trail_toward_Machhapuchchhre_Base_Camp,_Nepal,_2016.jpg",
+  "title": "ABC - Trail toward Machhapuchchhre Base Camp, Nepal, 2016"
+ },
+ "abc-5": {
+  "cap": "Machhapuchhre from Annapurna Base Camp",
+  "h": 4130,
+  "by": "Syantoz",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazing_Annapurna_Base_Camp.JPG",
+  "title": "Amazing Annapurna Base Camp"
+ },
+ "langtang-1": {
+  "cap": "Bridge over the Langtang Khola",
+  "h": null,
+  "by": "Pustam.EGR",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hanging_Bridge_Langtang_Trekking.jpg",
+  "title": "Hanging Bridge Langtang Trekking"
+ },
+ "langtang-2": {
+  "cap": "Stupa in the Langtang valley",
+  "h": null,
+  "by": "Sangyam adventurer",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Guardian_of_the_Langtang_Valley.jpg",
+  "title": "Guardian of the Langtang Valley"
+ },
+ "langtang-3": {
+  "cap": "Kyanjin Gompa",
+  "h": 3870,
+  "by": "Bcd4e6",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kyanjin_Gompa,_Langtang.jpg",
+  "title": "Kyanjin Gompa, Langtang"
+ },
+ "langtang-4": {
+  "cap": "Kyanjin Gompa from Kyanjin Ri",
+  "h": null,
+  "by": "Bcd4e6",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kyanjin_Gompa_from_Kyanjin_Ri,_Langtang.jpg",
+  "title": "Kyanjin Gompa from Kyanjin Ri, Langtang"
+ },
+ "langtang-5": {
+  "cap": "Donkeys on the forest trail, Langtang valley",
+  "h": null,
+  "by": "Miiwii23",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hard-working_donkeys_in_the_Langtang_valley.jpg",
+  "title": "Hard-working donkeys in the Langtang valley"
+ },
+ "langtang-6": {
+  "cap": "Forest and falls at Domen",
+  "h": null,
+  "by": "Sunny Shrestha",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Domen_in_Langtang_Region.jpg",
+  "title": "Domen in Langtang Region"
+ },
+ "poonhill-1": {
+  "cap": "Stone steps through Ghorepani",
+  "h": 2860,
+  "by": "Gerd Eichmann",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ghorepani-08-Dorfstrasse-2013-gje.jpg",
+  "title": "Ghorepani-08-Dorfstrasse-2013-gje"
+ },
+ "poonhill-2": {
+  "cap": "First light on Poon Hill",
+  "h": 3210,
+  "by": "Gerd Eichmann",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Poon_Hill-66-Guide-2013-gje.jpg",
+  "title": "Poon Hill-66-Guide-2013-gje"
+ },
+ "poonhill-3": {
+  "cap": "Above Ghandruk",
+  "h": 2010,
+  "by": "Bijaya2043",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ghandruk_(1).JPG",
+  "title": "Ghandruk (1)"
+ },
+ "lodge-low": {
+  "cap": "Guesthouse kitchen and dining room, Lukla",
+  "h": 2840,
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lukla,_Shop,_Guesthouse,_Homestay,_Nepal.jpg",
+  "title": "Lukla, Shop, Guesthouse, Homestay, Nepal"
+ },
+ "lodge-high": {
+  "cap": "Lodge dining room, Gorak Shep",
+  "h": 5164,
+  "by": "Gerd Eichmann",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gorak_Shep-13-Snowland_Inn-2007-gje.jpg",
+  "title": "Gorak Shep-13-Snowland Inn-2007-gje"
+ }
+}

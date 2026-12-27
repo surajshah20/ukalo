@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ukalo case study</title>
+<meta name="claude:search" content="Rash Studio portfolio case study for Ukalo, a self-initiated concept: a booking site for treks in Nepal where you choose by altitude. Shows the live terrain map, the four climbs on one chart, the day by day itinerary, trail signs, the trek pass and phone screens. Large black type on white with full-width pictures.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..600&display=swap">
+<style>
+:root{color-scheme:light;--k:#0b0b0b;--g:clamp(20px,2.8vw,44px)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--k);font:17px/1.55 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,p,dl,dd,figure{margin:0}img{display:block;width:100%;height:auto}a{color:inherit}h1,h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;letter-spacing:-.035em;line-height:.95;text-wrap:balance}
+h1{font-size:clamp(92px,19vw,330px);line-height:.8;margin-left:-.04em}h2{font-size:clamp(32px,4.4vw,72px)}p{max-width:60ch;text-wrap:pretty}:focus-visible{outline:3px solid #d42713;outline-offset:3px}
+.bar{display:flex;justify-content:space-between;gap:20px;padding:18px var(--g);font-weight:600;border-bottom:1px solid #d9d9d9}.bar a{text-decoration:none}
+.head{padding:clamp(56px,6vw,100px) var(--g) clamp(40px,4vw,64px);display:grid;gap:clamp(28px,3vw,48px)}.head p{font-size:clamp(19px,1.7vw,26px);line-height:1.4;max-width:34em}
+dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding:36px var(--g) 0}dt{color:#5c5c5c}
+.sec{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding:clamp(64px,8.5vw,136px) var(--g) clamp(30px,3.4vw,54px)}.sec h2{grid-column:1/6}.sec div{grid-column:6/12;display:grid;gap:14px;font-size:clamp(17px,1.3vw,20px)}
+.wide{padding:0 var(--g);display:grid;gap:var(--g)}.off{width:83%;margin-left:auto}
+.phones{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--g);padding:var(--g);margin-top:var(--g);background:#13296f}
+footer{background:var(--k);color:#fff;padding:clamp(48px,7vw,110px) var(--g);display:grid;gap:22px;margin-top:clamp(56px,8vw,128px)}footer p{font-size:18px}.go{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:99px;background:#fff;color:#0b0b0b;font-weight:600;text-decoration:none;width:max-content}footer .src{font-size:15px;color:#c9c9c9}
+@media(max-width:760px){.sec h2,.sec div{grid-column:1/-1}dl{grid-template-columns:1fr 1fr}.off{width:100%}.phones{grid-template-columns:1fr 1fr}.phones img:first-child{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header class="bar"><a href="https://rashstudio.in">RASH Studio</a><span>Self-initiated concept, not client work</span></header>
+<main>
+<div class="head"><h1>Ukalo</h1><p>A trek booking site that starts with altitude. We made the name, the identity, a live map of the real Himalaya, and four itineraries checked against altitude guidance.</p></div>
+<img src="img/d_hero.webp" alt="The home page: a height ruler at 5,364 metres beside a map of the Khumbu valley, coloured lime up to that height">
+<dl><div><dt>Type</dt><dd>Concept project</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Scope</dt><dd>Naming, identity, mapping, trail signs, website</dd></div><div><dt>Built with</dt><dd>Hand-written WebGL, open elevation data</dd></div></dl>
+
+<section class="sec"><h2>Height decides the trip</h2><div><p>Trek sites tend to sell the photograph. But how high you sleep decides how many days you need, which months work and how your body copes. So the first question here is a height.</p><p>Pull the ruler up and colour floods the valleys to that level. When it reaches a trek’s high point, that trek is yours to plan.</p></div></section>
+<img src="img/map_langtang.webp" alt="Map of the Langtang valley, lime below 4,980 metres and pale above, with the trail in red" loading="lazy">
+
+<section class="sec"><h2>Then you see the place</h2><div><p>The map asks the question and a photograph answers it. Choose a trek and the opening picture changes to that mountain. As you read the itinerary, the day’s photo changes with you.</p><p>Each picture shows the place it names. Days with no good photograph go without one. One colour treatment holds 33 photographs by 21 people together.</p></div></section>
+<img src="img/d_lead.webp" alt="The Annapurna trek selected: a walker on a boulder facing Annapurna South, with a sign naming the view" loading="lazy">
+
+<section class="sec"><h2>The terrain is real</h2><div><p>The map holds measured elevation for four regions and draws contours, shading and colour live, so any height can be the waterline. Trails are traced over the terrain between stops. Some stops in the Annapurna gorge are placed approximately, and the site says so.</p></div></section>
+<div class="wide"><img src="img/d_chart.webp" alt="Four treks drawn as climb profiles on one chart" loading="lazy"><img class="off" src="img/d_day.webp" alt="Day by day itinerary beside a map and a photo of Ama Dablam that follow it" loading="lazy"></div>
+
+<section class="sec"><h2>Paced by a rule, not a brochure</h2><div><p>Medical guidance suggests sleeping no more than 500 m higher each night above 3,000 m, with a rest day for every 1,000 m gained. We planned all four treks inside those limits, and an automatic check fails if an edit breaks them.</p><p>Each day shows its climb as a bar against that limit. It adds a night at Dughla that many Everest itineraries skip.</p></div></section>
+<img src="img/signs.webp" alt="Concept trail signs with heights in large numerals, and a folded Khumbu trail map" loading="lazy">
+
+<section class="sec"><h2>Rooms get simpler as you climb</h2><div><p>Instead of a hotel list, every night is a small floor plan hung at its own height. Choose Comfort and private bathrooms appear in lime, but only in villages where trekking guides report them.</p><p>The guide is part of every trek, so the choices are who shares them and which language they speak.</p></div></section>
+<img src="img/d_stay.webp" alt="Nine lodge room plans rising from 2,610 to 5,164 metres. The highest three have no private bathroom" loading="lazy">
+
+<section class="sec"><h2>Paint on a rock</h2><div><p>The red and white stripe comes from painted trail marks. It is the ruler’s pointer, the edge of the trek pass and the signpost.</p><p>Everything else is a survey map’s economy: one blue ink, one lime for ground you can reach, red for where you are.</p></div></section>
+<div class="wide"><img src="img/d_book.webp" alt="The booking form and a trek pass with a red and white striped edge" loading="lazy"></div>
+<div class="phones"><img src="img/m_hero.webp" alt="Phone screen: choosing a height" loading="lazy"><img src="img/m_chart.webp" alt="Phone screen: comparing climbs" loading="lazy"><img src="img/m_day.webp" alt="Phone screen: day four, with its photo" loading="lazy"><img src="img/m_stay.webp" alt="Phone screen: lodge rooms by height" loading="lazy"><img src="img/m_book.webp" alt="Phone screen: trek pass" loading="lazy"></div>
+
+<section class="sec"><h2>What we would test next</h2><div><p>The itineraries, with working guides. They would know which lodges close, where the trail has moved and which days feel longer than the numbers say.</p></div></section>
+</main>
+<footer><h2>Self-initiated, start to finish</h2><p>Ukalo is a Rash Studio concept project. No client commissioned it. It is not a trekking agency and takes no bookings.</p><a class="go" href="https://claude.ai/artifact/X2G8wSVJsYoGHFDKerEbYc">Open the Ukalo site</a><p><a href="https://rashstudio.in">rashstudio.in</a></p><p class="src">Terrain: Mapzen terrain tiles. SRTM and GMTED2010 data courtesy of the U.S. Geological Survey. Pacing: <a href="https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html">CDC Yellow Book</a>.</p><p class="src">Photos from Wikimedia Commons, cropped and toned: <a href="https://commons.wikimedia.org/wiki/File:Everest,_Nuptse,_Khumbu_Glacier,_Nepal,_Himalayas.jpg">Everest and Khumbu Glacier</a> by Vyacheslav Argenberg, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Annapurna_Base_Camp,_Ghandruk,_Nepal_(Unsplash).jpg">Annapurna Base Camp</a> by Arto Marttinen, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>; <a href="https://commons.wikimedia.org/wiki/File:Entrance_to_Tengboche_Monastery.jpg">Tengboche Monastery gate</a> by Faj2323, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. The Ukalo site credits all 33.</p></footer>
+</body>
+</html>
