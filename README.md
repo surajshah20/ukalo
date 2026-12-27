@@ -2,6 +2,8 @@
 
 Self-initiated concept project by Rash Studio. Not commissioned client work, not a trekking agency.
 
+**Live site:** https://ukalo-pi.vercel.app/
+
 - `site/` the website: plain HTML, CSS and JavaScript built with Vite. No UI, map or animation libraries
   - `src/map.js` the live terrain map (WebGL2), `src/treks.js` the itineraries, `public/terrain/` elevation for four regions
 - `case/` the portfolio case study, a static page
